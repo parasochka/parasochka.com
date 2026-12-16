@@ -19,6 +19,12 @@
     <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="x-default" href="https://parasochka.com/greekly/"/>
   </url>
   <url>
+    <loc>https://parasochka.com/smena/</loc>
+    <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="en" href="https://parasochka.com/smena/"/>
+    <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="ru" href="https://parasochka.com/ru/smena/"/>
+    <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="x-default" href="https://parasochka.com/smena/"/>
+  </url>
+  <url>
     <loc>https://parasochka.com/privacy-policy/</loc>
   </url>
   <url>
@@ -41,6 +47,12 @@
     <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="en" href="https://parasochka.com/greekly/"/>
     <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="ru" href="https://parasochka.com/ru/greekly/"/>
     <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="x-default" href="https://parasochka.com/greekly/"/>
+  </url>
+  <url>
+    <loc>https://parasochka.com/ru/smena/</loc>
+    <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="en" href="https://parasochka.com/smena/"/>
+    <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="ru" href="https://parasochka.com/ru/smena/"/>
+    <xhtml:link xmlns:xhtml="http://www.w3.org/1999/xhtml" rel="alternate" hreflang="x-default" href="https://parasochka.com/smena/"/>
   </url>
   <url>
     <loc>https://parasochka.com/ru/privacy-policy/</loc>
